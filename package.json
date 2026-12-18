@@ -20,7 +20,7 @@
     "type": "vue-tsc --noEmit -p tsconfig.app.json --composite false"
   },
   "dependencies": {
-    "firebase": "13.5.0",
+    "firebase": "13.5.1",
     "marked": "18.4.1",
     "vue": "3.5.47"
   },
