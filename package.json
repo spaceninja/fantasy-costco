@@ -21,7 +21,7 @@
   },
   "dependencies": {
     "firebase": "13.5.1",
-    "marked": "18.4.4",
+    "marked": "18.4.5",
     "vue": "3.5.48"
   },
   "devDependencies": {
